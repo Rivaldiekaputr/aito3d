@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "solidworks": {
+      "command": "C:\\Users\\Herik Saputra Siahaa\\.local\\bin\\uvx.exe",
+      "args": [
+        "--python",
+        "3.13",
+        "solidworks-mcp-python",
+        "--year",
+        "2022"
+      ],
+      "env": {
+        "SOLIDWORKS_MCP_TOOL_MODE": "search"
+      }
+    }
+  }
+}

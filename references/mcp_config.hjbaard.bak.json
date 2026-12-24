@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "solidworks": {
+      "command": "C:\\Users\\Herik Saputra Siahaa\\.local\\bin\\uvx.exe",
+      "args": ["solidworks-mcp"]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+# SolidWorks temporary & lock files
+~$*.SLDPRT
+~$*.SLDASM
+~$*.SLDDRW
+~$*.sldprt
+~$*.sldasm
+~$*.slddrw
+*.tmp
+
+# Cloned external reference repositories (nested git repos)
+references/alisamsam-solidworks-mcp/
+references/mcp-server-solidworks/
+references/soheil-mp-solidworks-mcp/
+references/SolidWorks-MCP/
+references/Solidworks-MCP-Server/
+references/SolidworksMCP-python/
+references/SolidworksMCP-TS/
+
+# Compiled .NET binaries
+references/soheil-mp-bin/

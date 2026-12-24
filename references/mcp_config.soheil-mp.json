@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "solidworks": {
+      "command": "c:\\Rivaldi\\aito3d\\references\\soheil-mp-bin\\sw2024\\solidworks-mcp.exe",
+      "env": {
+        "SWMCP_VBA": "off",
+        "SWMCP_WRITE_ROOTS": "c:\\Rivaldi\\aito3d"
+      }
+    }
+  }
+}
